@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroConecta - Agrinho 2026</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1 id="titulo">🌱 AgroConecta</h1>
+    <p>Tecnologia conectando Campo e Cidade</p>
+
+    <button id="btnTema">
+        🌙 Alternar Tema
+    </button>
+</header>
+
+<nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#tecnologias">Tecnologias</a>
+    <a href="#calculadora">Calculadora</a>
+    <a href="#quiz">Quiz</a>
+    <a href="#ia">IA</a>
+</nav>
+
+<section id="sobre">
+    <h2>Sobre o Projeto</h2>
+
+    <p>
+        O AgroConecta demonstra como a tecnologia pode aproximar produtores rurais
+        e consumidores urbanos, promovendo sustentabilidade, inovação e qualidade de vida.
+    </p>
+</section>
+
+<section id="tecnologias">
+    <h2>Tecnologias Sustentáveis</h2>
+
+    <div id="listaTecnologias"></div>
+</section>
+
+<section id="calculadora">
+    <h2>Calculadora de Impacto Sustentável</h2>
+
+    <label for="produtos">
+        Quantos produtos locais você compra por mês?
+    </label>
+
+    <input
+        type="number"
+        id="produtos"
+        min="0"
+        placeholder="Digite uma quantidade"
+    >
+
+    <button id="btnCalcular">
+        Calcular Impacto
+    </button>
+
+    <p id="resultado"></p>
+</section>
+
+<section id="quiz">
+    <h2>Quiz Sustentável</h2>
+
+    <p>
+        Qual tecnologia ajuda a reduzir o desperdício de água na agricultura?
+    </p>
+
+    <button class="quiz-btn" data-correta="true">
+        Irrigação Inteligente
+    </button>
+
+    <button class="quiz-btn" data-correta="false">
+        Desperdício de Água
+    </button>
+
+    <p id="quizResultado"></p>
+</section>
+
+<section id="ia">
+    <h2>Reflexão sobre Inteligência Artificial</h2>
+
+    <p>
+        A IA está presente em várias atividades do cotidiano.
+    </p>
+
+    <button id="btnReflexao">
+        Mostrar Reflexão
+    </button>
+
+    <p id="reflexao"></p>
+</section>
+
+<footer>
+    <p>Projeto Agrinho 2026 - AgroConecta</p>
+</footer>
+
+</body>
+</html>
